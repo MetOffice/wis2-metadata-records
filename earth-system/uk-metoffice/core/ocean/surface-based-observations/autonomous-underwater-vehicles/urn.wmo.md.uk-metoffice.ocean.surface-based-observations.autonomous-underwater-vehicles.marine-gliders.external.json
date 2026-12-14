@@ -1,0 +1,133 @@
+{	
+  "id": "urn:wmo:md:uk-metoffice:ocean.surface-based-observations.autonomous-underwater-vehicles.marine-gliders",	
+  "type": "Feature",
+  "conformsTo": [	
+    "http://wis.wmo.int/spec/wcmp/2/conf/core"	
+  ],  
+  "geometry": {
+      "type": "Polygon",
+      "coordinates": [[             
+        [-16,62.74],
+        [13,62.74],
+        [13,46],
+        [-16,46],
+        [-16,62.74] 
+     ]]
+ },
+ "time": {
+  "interval": ["2022-09-01", ".."]
+  }, 
+  "properties": {
+    "title": "Marine Gliders",	
+    "description": "High‑resolution sub‑surface oceanographic profiles collected by autonomous marine gliders. These gliders repeatedly profile the upper water column to depths of up to ~1,000m, measuring temperature, salinity, and where available, biogeochemical variables such as dissolved oxygen, chlorophyll and CDOM. Data are gathered and quality‑controlled by the National Oceanography Centre (NOC), then delivered to the Met Office in near real time for conversion into standard formats and disseminated to downstream systems and worldwide via the WMO. These are issued under two separate headers: SOVX05: This is deployed under the Met Office’s HPC Marine Glider (MOGLI) programme. Operating in the northern North Sea. MOGLI gliders provide critical coverage in a region with limited subsurface observations, improving ocean analysis, reducing model biases, and enhancing the skill of high‑resolution North Sea forecasting systems. SOVX02: These are gliders deployed during short term research projects where the data is shared with the Met Office. Data is produced every 90 mins to once a day.",	
+    "contacts": [	
+      {	
+        "identifier": "MO",
+        "name": "Met Office",	
+        "organization": "Met Office",	
+        "phones": [	
+          {	
+            "value": "+443301350000"	
+          }	
+        ],	
+        "emails": [	
+          {	
+            "value": "servicedesk@metoffice.gov.uk"	
+          }	
+        ],	
+        "addresses": [	
+          {	
+            "deliveryPoint": [	
+              "FitzRoy Road"	
+            ],	
+            "name": "Met Office",	
+            "city": "Exeter",	
+            "administrativeArea": "Devon",
+            "postalCode": "EX1 3PB",	
+            "country": "GBR"	
+          }
+        ],	
+        "links": [	
+          {	
+            "rel": "canonical",	
+            "type": "text/html",	
+            "href": "https://www.metoffice.gov.uk/about-us/contact"	
+          }	
+        ],	
+        "contactInstructions": "Contact us online, by phone, or by post. If you wish to contact us by phone, please call during working hours.",
+        "roles": ["host","producer"]
+      }
+    ],			
+    "keywords": [	
+       "ocean",
+       "surface based observations",
+       "autonomous underwater vehicles",
+       "gliders"	
+     ],	
+    "themes": [	
+      {	
+        "concepts": [	
+          {	
+            "id": "Decision-ready",	
+            "title": "Decision ready",
+            "url": "http://reference.metoffice.gov.uk/DataCategories/data-readiness/Decision-ready"	
+          }	
+        ],	
+        "scheme": "http://reference.metoffice.gov.uk/DataCategories/data-readiness"
+      },
+      {	
+        "concepts": [	
+          {	
+            "id": "Observations",	
+            "title": "Observations",
+            "description": "Observations data are defined as measurements of the physical, chemical and/or biological environment, measured at a specific time in the past.  They may be direct or indirect measurements and may be feature or coverage data.  In order to be valid, observations data must carry geospatial and temporal metadata as well as variable values (or equivalent such as pixel values for a faster coverage).",	
+            "url": "http://reference.metoffice.gov.uk/DataCategories/data-types/Observations"	
+          }	
+        ],	
+        "scheme": "http://reference.metoffice.gov.uk/DataCategories/data-types"
+      },
+      {	
+        "concepts": [	
+          {	
+            "id": "ocean",	
+            "title": "Ocean",	
+            "url": "http://codes.wmo.int/wis/topic-hierarchy/earth-system-discipline/ocean"	
+          }	
+        ],	
+        "scheme": "http://codes.wmo.int/wis/topic-hierarchy/earth-system-discipline"
+       }
+    ],	
+    "created": "2026-12-04T15:00:00Z",	
+    "updated": "2026-12-04T15:00:00Z",
+    "wmo:dataPolicy": "core",
+    "rights": "Users are granted free and unrestricted access to this data, without charge and with no conditions on use. Users are requested to attribute the producer of this data. WMO Unified Data Policy (Resolution 1 (Cg-Ext 2021))",
+    "type": "dataset",
+    "formats": [
+     {
+        "name":"text",
+        "mediaType":"text/plain"
+     }
+    ]
+  },	
+  "links": [
+    {
+      "rel": "about",
+      "href": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/marine-gliders",
+      "type": "text/html",
+      "title": "Marine gliders"
+    },
+     {
+      "rel": "related",
+      "href": "https://www.metoffice.gov.uk/blog/2025/how-does-the-met-office-take-ocean-observations",
+      "type": "text/html",
+      "title": "Marine observations"
+    },
+    {
+      "rel": "items",
+      "href": "mqtts://broker.metoffice.gov.uk",
+      "channel": "origin/a/wis2/uk-metoffice/data/core/ocean/surface-based-observations/autonomous-underwater-vehicles",
+      "type": "application/geo+json",
+      "title": "Data notifications broker"
+    }
+  ]
+}
