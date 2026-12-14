@@ -1,0 +1,65 @@
+[
+  {
+    "rel_path": "earth-system/uk-metoffice/core/ocean/surface-based-observations/autonomous-underwater-vehicles/urn.wmo.md.uk-metoffice.ocean.surface-based-observations.autonomous-underwater-vehicles.marine-gliders.external.json",
+    "status": "ADD",
+    "rel": "canonical",
+    "topic": "origin/a/wis2/uk-metoffice/metadata",
+    "notification": {
+      "id": "7add5e83-dbbe-40d7-b844-28bd10c35967",
+      "conformsTo": [
+        "http://wis.wmo.int/spec/wnm/1/conf/core"
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -16,
+              62.74
+            ],
+            [
+              13,
+              62.74
+            ],
+            [
+              13,
+              46
+            ],
+            [
+              -16,
+              46
+            ],
+            [
+              -16,
+              62.74
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "pubtime": "2026-12-14T11:51:13Z",
+        "data_id": "urn:wmo:md:uk-metoffice:ocean.surface-based-observations.autonomous-underwater-vehicles.marine-gliders",
+        "metadata_id": "urn:wmo:md:uk-metoffice:ocean.surface-based-observations.autonomous-underwater-vehicles.marine-gliders",
+        "cache": true,
+        "integrity": {
+          "method": "sha512",
+          "value": "ZwuqxTraygGd4x7J9vA6Ehi4Qcwl0wu7uWotWjwqPDcKyE4gTRq5dyTACxVhw1nQhT9O7FOugmX8aTIBQ8qLkQ=="
+        },
+        "datetime": "2026-12-04T15:00:00Z"
+      },
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/MetOffice/wis2-metadata-records/main/earth-system/uk-metoffice/core/ocean/surface-based-observations/autonomous-underwater-vehicles/urn.wmo.md.uk-metoffice.ocean.surface-based-observations.autonomous-underwater-vehicles.marine-gliders.external.json",
+          "rel": "canonical",
+          "type": "application/json",
+          "length": 5576
+        }
+      ]
+    },
+    "validation_passed": true,
+    "validation_errors": [],
+    "published": true,
+    "publish_error": null
+  }
+]
