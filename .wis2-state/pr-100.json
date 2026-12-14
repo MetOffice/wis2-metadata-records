@@ -1,0 +1,65 @@
+[
+  {
+    "rel_path": "earth-system/uk-metoffice/core/ocean/surface-based-observations/animal-borne-sensors/urn.wmo.md.uk-metoffice.ocean.surface-based-observations.animal-borne-sensors.animal-borne-ocean-profilers.external.json",
+    "status": "ADD",
+    "rel": "canonical",
+    "topic": "origin/a/wis2/uk-metoffice/metadata",
+    "notification": {
+      "id": "1e739e79-9d63-4136-9c98-aa3409356c68",
+      "conformsTo": [
+        "http://wis.wmo.int/spec/wnm/1/conf/core"
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -180,
+              90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              -180,
+              -90
+            ],
+            [
+              -180,
+              90
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "pubtime": "2026-12-14T11:45:31Z",
+        "data_id": "urn:wmo:md:uk-metoffice:ocean.surface-based-observations.animal-borne-sensors.animal-borne-ocean-profilers",
+        "metadata_id": "urn:wmo:md:uk-metoffice:ocean.surface-based-observations.animal-borne-sensors.animal-borne-ocean-profilers",
+        "cache": true,
+        "integrity": {
+          "method": "sha512",
+          "value": "nMckxi8i8vbEX93Y2AXZItOhn7ANhuuiBN1dYWHnOYrxRUGSpWjUYN8YhZdNfL6aX7brmmb1N2GvjJep20TTAw=="
+        },
+        "datetime": "2026-12-04T15:00:00Z"
+      },
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/MetOffice/wis2-metadata-records/main/earth-system/uk-metoffice/core/ocean/surface-based-observations/animal-borne-sensors/urn.wmo.md.uk-metoffice.ocean.surface-based-observations.animal-borne-sensors.animal-borne-ocean-profilers.external.json",
+          "rel": "canonical",
+          "type": "application/json",
+          "length": 4775
+        }
+      ]
+    },
+    "validation_passed": true,
+    "validation_errors": [],
+    "published": true,
+    "publish_error": null
+  }
+]
